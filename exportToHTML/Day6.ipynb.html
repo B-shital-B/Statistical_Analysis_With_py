@@ -1,0 +1,64 @@
+<html>
+<head>
+<title>Day6.ipynb</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+.s1 { color: #cf8e6d;}
+.s2 { color: #bcbec4;}
+.s3 { color: #6aab73;}
+.s4 { color: #7a7e85;}
+.s5 { color: #2aacb8;}
+.ls0 { height: 1px; border-width: 0; color: #43454a; background-color:#43454a}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Day6.ipynb</font>
+</center></td></tr></table>
+<pre><span class="s0">#%% 
+</span><span class="s1">import </span><span class="s0">numpy </span><span class="s1">as </span><span class="s0">np</span>
+<span class="s1">import </span><span class="s0">pandas </span><span class="s1">as </span><span class="s0">pd</span>
+<span class="s1">from </span><span class="s0">scipy </span><span class="s1">import </span><span class="s0">stats</span>
+<span class="s1">import </span><span class="s0">os</span>
+<hr class="ls0"><span class="s0">#%% 
+housing </span><span class="s2">= </span><span class="s0">pd</span><span class="s2">.</span><span class="s0">read_csv</span><span class="s2">(</span><span class="s3">&quot;D:/Datasets/Datasets/Housing.csv&quot;</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+#paired-Samples Scenario <hr class="ls0">#%% 
+df</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'driveway'</span><span class="s2">)[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">shape</span><hr class="ls0"><span class="s0">#%% 
+dw </span><span class="s2">= </span><span class="s0">housing</span><span class="s2">[</span><span class="s0">housing</span><span class="s2">[</span><span class="s3">'driveway'</span><span class="s2">] == </span><span class="s3">'yes'</span><span class="s2">]</span>
+<span class="s0">with_driveway_price </span><span class="s2">= </span><span class="s0">dw</span><span class="s2">[</span><span class="s3">'price'</span><span class="s2">]</span>
+
+<span class="s0">w_dw </span><span class="s2">= </span><span class="s0">housing</span><span class="s2">[</span><span class="s0">housing</span><span class="s2">[</span><span class="s3">'driveway'</span><span class="s2">] == </span><span class="s3">'no'</span><span class="s2">]  </span><span class="s4"># Changed 'NO' to 'no' (or 'No')</span>
+<span class="s0">wo_driveway_price </span><span class="s2">= </span><span class="s0">w_dw</span><span class="s2">[</span><span class="s3">'price'</span><span class="s2">]</span><hr class="ls0"><span class="s0">#%% 
+wo_driveway_price</span><hr class="ls0"><span class="s0">#%% 
+with_driveway_price</span><hr class="ls0"><span class="s0">#%% md 
+H0 :Varience are Equal 
+H1:Varience notEqual <hr class="ls0">#%% 
+result </span><span class="s2">= </span><span class="s0">stats</span><span class="s2">.</span><span class="s0">bartlett</span><span class="s2">(</span><span class="s0">wo_driveway_price </span><span class="s2">, </span><span class="s0">with_driveway_price</span><span class="s2">)</span>
+<span class="s1">if </span><span class="s0">result</span><span class="s2">[</span><span class="s5">1</span><span class="s2">] &lt; </span><span class="s5">0.05</span><span class="s2">:</span>
+    <span class="s0">print</span><span class="s2">(</span><span class="s3">&quot;We reject H0 at 5% l.o.s Hence variences might be unequal&quot;</span><span class="s2">)</span>
+<span class="s1">else</span><span class="s2">:</span>
+    <span class="s0">print</span><span class="s2">(</span><span class="s3">&quot;We fail to reject H0 at 5% l.o.s Hence variences might be equal&quot;</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+stats</span><span class="s2">.</span><span class="s0">ttest_ind</span><span class="s2">(</span><span class="s0">wo_driveway_price </span><span class="s2">, </span><span class="s0">with_driveway_price </span><span class="s2">,</span><span class="s0">equal_var</span><span class="s2">=</span><span class="s1">False</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+stats</span><span class="s2">.</span><span class="s0">ttest_ind</span><span class="s2">(</span><span class="s0">wo_driveway_price </span><span class="s2">, </span><span class="s0">with_driveway_price</span><span class="s2">,</span><span class="s0">alternative</span><span class="s2">=</span><span class="s3">'less' </span><span class="s2">,</span><span class="s0">equal_var</span><span class="s2">=</span><span class="s1">False</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+stats</span><span class="s2">.</span><span class="s0">ttest_ind</span><span class="s2">( </span><span class="s0">with_driveway_price</span><span class="s2">, </span><span class="s0">wo_driveway_price</span><span class="s2">,</span><span class="s0">alternative</span><span class="s2">=</span><span class="s3">'greater' </span><span class="s2">,</span><span class="s0">equal_var</span><span class="s2">=</span><span class="s1">False</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+housing</span><hr class="ls0"><span class="s0">#%% 
+pref </span><span class="s2">= </span><span class="s0">housing</span><span class="s2">[</span><span class="s0">housing</span><span class="s2">[</span><span class="s3">'prefarea'</span><span class="s2">] == </span><span class="s3">'yes'</span><span class="s2">]</span>
+<span class="s0">with_prefarea_price </span><span class="s2">= </span><span class="s0">dw</span><span class="s2">[</span><span class="s3">'price'</span><span class="s2">]</span>
+
+<span class="s0">w_dw </span><span class="s2">= </span><span class="s0">housing</span><span class="s2">[</span><span class="s0">housing</span><span class="s2">[</span><span class="s3">'prefarea'</span><span class="s2">] == </span><span class="s3">'no'</span><span class="s2">]</span>
+<span class="s0">no_prefarea_price </span><span class="s2">= </span><span class="s0">w_dw</span><span class="s2">[</span><span class="s3">'price'</span><span class="s2">]</span><hr class="ls0"><span class="s0">#%% 
+no_prefarea_price</span><hr class="ls0"><span class="s0">#%% 
+result </span><span class="s2">= </span><span class="s0">stats</span><span class="s2">.</span><span class="s0">bartlett</span><span class="s2">(</span><span class="s0">no_prefarea_price </span><span class="s2">, </span><span class="s0">with_prefarea_price</span><span class="s2">)</span>
+<span class="s1">if </span><span class="s0">result</span><span class="s2">[</span><span class="s5">1</span><span class="s2">] &lt; </span><span class="s5">0.05</span><span class="s2">:</span>
+    <span class="s0">print</span><span class="s2">(</span><span class="s3">&quot;We reject H0 at 5% l.o.s Hence predered area&quot;</span><span class="s2">)</span>
+<span class="s1">else</span><span class="s2">:</span>
+    <span class="s0">print</span><span class="s2">(</span><span class="s3">&quot;We fail to reject H0 at 5% l.o.s Hence not prefered area&quot;</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+stats</span><span class="s2">.</span><span class="s0">ttest_ind</span><span class="s2">( </span><span class="s0">with_prefarea_price </span><span class="s2">, </span><span class="s0">no_prefarea_price </span><span class="s2">, </span><span class="s0">alternative</span><span class="s2">=</span><span class="s3">&quot;greater&quot; </span><span class="s2">,</span><span class="s0">equal_var</span><span class="s2">=</span><span class="s1">False</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+result</span></pre>
+</body>
+</html>

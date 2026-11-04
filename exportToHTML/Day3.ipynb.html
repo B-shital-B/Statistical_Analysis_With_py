@@ -1,0 +1,83 @@
+<html>
+<head>
+<title>Day3.ipynb</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+.s1 { color: #cf8e6d;}
+.s2 { color: #bcbec4;}
+.s3 { color: #2aacb8;}
+.s4 { color: #7a7e85;}
+.ls0 { height: 1px; border-width: 0; color: #43454a; background-color:#43454a}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Day3.ipynb</font>
+</center></td></tr></table>
+<pre><span class="s0">#%% md 
+Normal Distribution : 
+Que1: <hr class="ls0">#%% 
+</span><span class="s1">from </span><span class="s0">scipy</span><span class="s2">.</span><span class="s0">stats </span><span class="s1">import </span><span class="s0">norm</span><hr class="ls0"><span class="s0">#%% 
+norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">58</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">64</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">4</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+Que2: <hr class="ls0">#%% 
+norm</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">200</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">180</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">30</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+norm</span><span class="s2">.</span><span class="s0">ppf</span><span class="s2">(</span><span class="s0">q</span><span class="s2">=</span><span class="s3">0.95</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">100</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">15</span><span class="s2">)   </span><span class="s4">#probability point function</span><hr class="ls0"><span class="s0">#%% 
+norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">124.67280440427209</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">100</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">15</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+Que3: <hr class="ls0">#%% 
+norm</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">2000</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">1678</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">500</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+norm</span><span class="s2">.</span><span class="s0">ppf</span><span class="s2">(</span><span class="s0">q</span><span class="s2">=</span><span class="s3">0.9</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">1678</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">500</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">1900</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">1678</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">500</span><span class="s2">) - </span><span class="s0">norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">1000</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">1678</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">500</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+Que4 <hr class="ls0">#%% 
+norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">60</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">80</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">10</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">75</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">80</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">10</span><span class="s2">) - </span><span class="s0">norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">60</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">80</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">10</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+Expected Students not completing the exam <hr class="ls0">#%% 
+norm</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">90</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">80</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">10</span><span class="s2">)*</span><span class="s3">60</span><hr class="ls0"><span class="s0">#%% md 
+Expected Students completing the exam <hr class="ls0">#%% 
+norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">90</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">80</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">10</span><span class="s2">)*</span><span class="s3">60</span><hr class="ls0"><span class="s0">#%% md 
+Que5 <hr class="ls0">#%% 
+mu </span><span class="s2">, </span><span class="s0">sigma </span><span class="s2">= </span><span class="s3">6.8</span><span class="s2">,</span><span class="s3">0.6</span>
+<span class="s0">norm</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">8</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s0">mu</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s0">sigma</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">6</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s0">mu</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s0">sigma</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">9</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s0">mu</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s0">sigma</span><span class="s2">) - </span><span class="s0">norm</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">x</span><span class="s2">=</span><span class="s3">7</span><span class="s2">,</span><span class="s0">loc</span><span class="s2">=</span><span class="s0">mu</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s0">sigma</span><span class="s2">)*</span><span class="s3">100</span><hr class="ls0"><span class="s0">#%% md 
+Simulation <hr class="ls0">#%% md 
+Que1 <hr class="ls0">#%% 
+</span><span class="s1">from </span><span class="s0">scipy</span><span class="s2">.</span><span class="s0">stats </span><span class="s1">import </span><span class="s0">poisson</span><hr class="ls0"><span class="s0">#%% 
+acc </span><span class="s2">= </span><span class="s0">poisson</span><span class="s2">.</span><span class="s0">rvs</span><span class="s2">(</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">12</span><span class="s2">,</span><span class="s0">size</span><span class="s2">=</span><span class="s3">30</span><span class="s2">)</span>
+<span class="s0">acc</span><hr class="ls0"><span class="s0">#%% 
+acc</span><span class="s2">.</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% md 
+Que2 <hr class="ls0">#%% 
+</span><span class="s1">from </span><span class="s0">scipy</span><span class="s2">.</span><span class="s0">stats </span><span class="s1">import </span><span class="s0">norm</span><hr class="ls0"><span class="s0">#%% 
+hours </span><span class="s2">= </span><span class="s0">norm</span><span class="s2">.</span><span class="s0">rvs</span><span class="s2">(</span><span class="s0">loc</span><span class="s2">=</span><span class="s3">6.8</span><span class="s2">,</span><span class="s0">scale</span><span class="s2">=</span><span class="s3">0.6</span><span class="s2">,</span><span class="s0">size</span><span class="s2">=</span><span class="s3">30</span><span class="s2">)</span>
+<span class="s0">hours</span><span class="s2">.</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% md 
+Central limit theorem <hr class="ls0">#%% 
+</span><span class="s1">from </span><span class="s0">scipy</span><span class="s2">.</span><span class="s0">stats </span><span class="s1">import </span><span class="s0">poisson</span>
+<span class="s1">import </span><span class="s0">numpy </span><span class="s1">as </span><span class="s0">np</span>
+<span class="s1">import </span><span class="s0">matplotlib</span><span class="s2">.</span><span class="s0">pyplot </span><span class="s1">as </span><span class="s0">plt</span><hr class="ls0"><span class="s0">#%% md 
+Poission Distribution. <hr class="ls0">#%% 
+lamb </span><span class="s2">=</span><span class="s3">12</span>
+<span class="s0">Vals </span><span class="s2">= []</span>
+<span class="s1">for </span><span class="s0">i </span><span class="s1">in </span><span class="s0">range</span><span class="s2">(</span><span class="s3">1</span><span class="s2">,</span><span class="s3">10001</span><span class="s2">):</span>
+    <span class="s0">acc </span><span class="s2">= </span><span class="s0">poisson</span><span class="s2">.</span><span class="s0">rvs</span><span class="s2">(</span><span class="s0">mu</span><span class="s2">=</span><span class="s0">lamb</span><span class="s2">,</span><span class="s0">size</span><span class="s2">=</span><span class="s3">10</span><span class="s2">)</span>
+    <span class="s0">Vals</span><span class="s2">.</span><span class="s0">append</span><span class="s2">(</span><span class="s0">acc</span><span class="s2">.</span><span class="s0">mean</span><span class="s2">())</span>
+<span class="s0">Vals </span><span class="s2">= </span><span class="s0">np</span><span class="s2">.</span><span class="s0">array</span><span class="s2">(</span><span class="s0">Vals</span><span class="s2">)</span>
+<span class="s0">plt</span><span class="s2">.</span><span class="s0">hist</span><span class="s2">(</span><span class="s0">Vals</span><span class="s2">,</span><span class="s0">bins</span><span class="s2">=</span><span class="s3">100</span><span class="s2">)</span>
+<span class="s0">plt</span><span class="s2">.</span><span class="s0">show</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% md 
+Binomial <hr class="ls0">#%% 
+</span><span class="s1">from </span><span class="s0">scipy</span><span class="s2">.</span><span class="s0">stats </span><span class="s1">import </span><span class="s0">binom</span>
+<span class="s1">import </span><span class="s0">numpy </span><span class="s1">as </span><span class="s0">np</span>
+<span class="s1">import </span><span class="s0">matplotlib</span><span class="s2">.</span><span class="s0">pyplot </span><span class="s1">as </span><span class="s0">plt</span><hr class="ls0"><span class="s0">#%% 
+acc </span><span class="s2">= </span><span class="s0">binom</span><span class="s2">.</span><span class="s0">rvs</span><span class="s2">(</span><span class="s0">n</span><span class="s2">=</span><span class="s3">40</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.25</span><span class="s2">,</span><span class="s0">size</span><span class="s2">=</span><span class="s3">10</span><span class="s2">)</span>
+<span class="s0">acc</span><span class="s2">.</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+Vals </span><span class="s2">= []</span>
+<span class="s1">for </span><span class="s0">i </span><span class="s1">in </span><span class="s0">range</span><span class="s2">(</span><span class="s3">1</span><span class="s2">,</span><span class="s3">10001</span><span class="s2">):</span>
+    <span class="s0">acc </span><span class="s2">= </span><span class="s0">binom</span><span class="s2">.</span><span class="s0">rvs</span><span class="s2">(</span><span class="s0">n</span><span class="s2">=</span><span class="s3">40</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.25</span><span class="s2">,</span><span class="s0">size</span><span class="s2">=</span><span class="s3">20</span><span class="s2">)</span>
+    <span class="s0">Vals</span><span class="s2">.</span><span class="s0">append</span><span class="s2">(</span><span class="s0">acc</span><span class="s2">.</span><span class="s0">mean</span><span class="s2">())</span>
+<span class="s0">Vals </span><span class="s2">= </span><span class="s0">np</span><span class="s2">.</span><span class="s0">array</span><span class="s2">(</span><span class="s0">Vals</span><span class="s2">)</span>
+<span class="s0">plt</span><span class="s2">.</span><span class="s0">hist</span><span class="s2">(</span><span class="s0">Vals</span><span class="s2">,</span><span class="s0">bins</span><span class="s2">=</span><span class="s3">100</span><span class="s2">)</span>
+<span class="s0">plt</span><span class="s2">.</span><span class="s0">show</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+</span></pre>
+</body>
+</html>

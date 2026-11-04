@@ -1,0 +1,81 @@
+<html>
+<head>
+<title>practice.py.ipynb</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+.s1 { color: #cf8e6d;}
+.s2 { color: #bcbec4;}
+.s3 { color: #2aacb8;}
+.s4 { color: #6aab73;}
+.s5 { color: #7a7e85;}
+.ls0 { height: 1px; border-width: 0; color: #43454a; background-color:#43454a}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+practice.py.ipynb</font>
+</center></td></tr></table>
+<pre><span class="s0">#%% 
+</span><span class="s1">import </span><span class="s0">statistics</span><hr class="ls0"><span class="s0">#%% 
+data</span><span class="s2">=[</span><span class="s3">10</span><span class="s2">,</span><span class="s3">10</span><span class="s2">,</span><span class="s3">20</span><span class="s2">,</span><span class="s3">30</span><span class="s2">,</span><span class="s3">30</span><span class="s2">,</span><span class="s3">40</span><span class="s2">,</span><span class="s3">50</span><span class="s2">]</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s0">statistics</span><span class="s2">.</span><span class="s0">mean</span><span class="s2">(</span><span class="s0">data</span><span class="s2">))</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s0">statistics</span><span class="s2">.</span><span class="s0">median</span><span class="s2">(</span><span class="s0">data</span><span class="s2">))</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s0">statistics</span><span class="s2">.</span><span class="s0">mode</span><span class="s2">(</span><span class="s0">data</span><span class="s2">))</span><hr class="ls0"><span class="s0">#%% 
+statistics</span><span class="s2">.</span><span class="s0">median_low</span><span class="s2">([</span><span class="s3">10</span><span class="s2">, </span><span class="s3">20</span><span class="s2">, </span><span class="s3">30</span><span class="s2">, </span><span class="s3">40</span><span class="s2">])</span>
+<hr class="ls0"><span class="s0">#%% 
+statistics</span><span class="s2">.</span><span class="s0">multimode</span><span class="s2">([</span><span class="s3">10</span><span class="s2">, </span><span class="s3">20</span><span class="s2">, </span><span class="s3">20</span><span class="s2">, </span><span class="s3">30</span><span class="s2">, </span><span class="s3">30</span><span class="s2">, </span><span class="s3">40</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+statistics</span><span class="s2">.</span><span class="s0">median_grouped</span><span class="s2">([</span><span class="s3">1</span><span class="s2">, </span><span class="s3">2</span><span class="s2">, </span><span class="s3">2</span><span class="s2">, </span><span class="s3">3</span><span class="s2">, </span><span class="s3">3</span><span class="s2">, </span><span class="s3">3</span><span class="s2">, </span><span class="s3">4</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+statistics</span><span class="s2">.</span><span class="s0">median_high</span><span class="s2">([</span><span class="s3">10</span><span class="s2">, </span><span class="s3">20</span><span class="s2">, </span><span class="s3">30</span><span class="s2">, </span><span class="s3">40</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+statistics</span><span class="s2">.</span><span class="s0">median_low</span><span class="s2">([</span><span class="s3">10</span><span class="s2">, </span><span class="s3">20</span><span class="s2">, </span><span class="s3">30</span><span class="s2">, </span><span class="s3">40</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+data </span><span class="s2">= [</span><span class="s3">10</span><span class="s2">, </span><span class="s3">12</span><span class="s2">, </span><span class="s3">14</span><span class="s2">, </span><span class="s3">16</span><span class="s2">, </span><span class="s3">18</span><span class="s2">]</span>
+
+<span class="s0">print</span><span class="s2">(</span><span class="s4">&quot;Variance:&quot;</span><span class="s2">, </span><span class="s0">statistics</span><span class="s2">.</span><span class="s0">variance</span><span class="s2">(</span><span class="s0">data</span><span class="s2">))</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s4">&quot;Standard Deviation:&quot;</span><span class="s2">, </span><span class="s0">statistics</span><span class="s2">.</span><span class="s0">stdev</span><span class="s2">(</span><span class="s0">data</span><span class="s2">))</span><hr class="ls0"><span class="s0">#%% 
+</span><span class="s1">import </span><span class="s0">numpy </span><span class="s1">as </span><span class="s0">np</span>
+<span class="s1">import </span><span class="s0">pandas </span><span class="s1">as </span><span class="s0">pd</span>
+
+<span class="s5"># 1. Create a sample dataset (e.g., student exam scores or execution times)</span>
+<span class="s0">data </span><span class="s2">= [</span><span class="s3">45</span><span class="s2">, </span><span class="s3">52</span><span class="s2">, </span><span class="s3">55</span><span class="s2">, </span><span class="s3">60</span><span class="s2">, </span><span class="s3">65</span><span class="s2">, </span><span class="s3">70</span><span class="s2">, </span><span class="s3">72</span><span class="s2">, </span><span class="s3">75</span><span class="s2">, </span><span class="s3">80</span><span class="s2">, </span><span class="s3">82</span><span class="s2">, </span><span class="s3">85</span><span class="s2">, </span><span class="s3">90</span><span class="s2">, </span><span class="s3">95</span><span class="s2">, </span><span class="s3">100</span><span class="s2">]</span>
+
+<span class="s5"># Convert into a Pandas Series for easy analysis</span>
+<span class="s0">scores_series </span><span class="s2">= </span><span class="s0">pd</span><span class="s2">.</span><span class="s0">Series</span><span class="s2">(</span><span class="s0">data</span><span class="s2">)</span>
+
+<span class="s0">print</span><span class="s2">(</span><span class="s4">&quot;--- Pandas Built-in Summary ---&quot;</span><span class="s2">)</span>
+<span class="s5"># .describe() gives a quick statistical overview of the dataset</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">describe</span><span class="s2">())</span>
+
+<span class="s0">print</span><span class="s2">(</span><span class="s4">&quot;</span><span class="s1">\n</span><span class="s4">--- Individual Statistical Measures ---&quot;</span><span class="s2">)</span>
+<span class="s5"># Central Tendency</span>
+<span class="s0">mean_val </span><span class="s2">= </span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">mean</span><span class="s2">()</span>
+<span class="s0">median_val </span><span class="s2">= </span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">median</span><span class="s2">()</span>
+<span class="s0">mode_val </span><span class="s2">= </span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">mode</span><span class="s2">().</span><span class="s0">tolist</span><span class="s2">() </span><span class="s5"># mode can return multiple values</span>
+
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;Mean: </span><span class="s1">{</span><span class="s0">mean_val</span><span class="s1">}</span><span class="s4">&quot;</span><span class="s2">)</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;Median: </span><span class="s1">{</span><span class="s0">median_val</span><span class="s1">}</span><span class="s4">&quot;</span><span class="s2">)</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;Mode: </span><span class="s1">{</span><span class="s0">mode_val</span><span class="s1">}</span><span class="s4">&quot;</span><span class="s2">)</span>
+
+<span class="s5"># Dispersion</span>
+<span class="s0">range_val </span><span class="s2">= </span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">max</span><span class="s2">() - </span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">min</span><span class="s2">()</span>
+<span class="s0">variance_val </span><span class="s2">= </span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">var</span><span class="s2">()  </span><span class="s5"># Sample variance (divides by n-1)</span>
+<span class="s0">std_val </span><span class="s2">= </span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">std</span><span class="s2">()      </span><span class="s5"># Sample standard deviation</span>
+
+<span class="s5"># Quartiles and Interquartile Range (IQR)</span>
+<span class="s0">q1 </span><span class="s2">= </span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">quantile</span><span class="s2">(</span><span class="s3">0.25</span><span class="s2">)</span>
+<span class="s0">q3 </span><span class="s2">= </span><span class="s0">scores_series</span><span class="s2">.</span><span class="s0">quantile</span><span class="s2">(</span><span class="s3">0.75</span><span class="s2">)</span>
+<span class="s0">iqr_val </span><span class="s2">= </span><span class="s0">q3 </span><span class="s2">- </span><span class="s0">q1</span>
+
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;Range: </span><span class="s1">{</span><span class="s0">range_val</span><span class="s1">}</span><span class="s4">&quot;</span><span class="s2">)</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;Variance (Sample): </span><span class="s1">{</span><span class="s0">variance_val</span><span class="s1">:</span><span class="s4">.2f</span><span class="s1">}</span><span class="s4">&quot;</span><span class="s2">)</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;Standard Deviation (Sample): </span><span class="s1">{</span><span class="s0">std_val</span><span class="s1">:</span><span class="s4">.2f</span><span class="s1">}</span><span class="s4">&quot;</span><span class="s2">)</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;Q1 (25th Percentile): </span><span class="s1">{</span><span class="s0">q1</span><span class="s1">}</span><span class="s4">&quot;</span><span class="s2">)</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;Q3 (75th Percentile): </span><span class="s1">{</span><span class="s0">q3</span><span class="s1">}</span><span class="s4">&quot;</span><span class="s2">)</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;IQR: </span><span class="s1">{</span><span class="s0">iqr_val</span><span class="s1">}</span><span class="s4">&quot;</span><span class="s2">)</span>
+
+<span class="s5"># Coefficient of Variation (CV) = (Standard Deviation / Mean) * 100</span>
+<span class="s0">cv_val </span><span class="s2">= (</span><span class="s0">std_val </span><span class="s2">/ </span><span class="s0">mean_val</span><span class="s2">) * </span><span class="s3">100</span>
+<span class="s0">print</span><span class="s2">(</span><span class="s4">f&quot;Coefficient of Variation: </span><span class="s1">{</span><span class="s0">cv_val</span><span class="s1">:</span><span class="s4">.2f</span><span class="s1">}</span><span class="s4">%&quot;</span><span class="s2">)</span></pre>
+</body>
+</html>

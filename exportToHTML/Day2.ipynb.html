@@ -1,0 +1,61 @@
+<html>
+<head>
+<title>Day2.ipynb</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+.s1 { color: #cf8e6d;}
+.s2 { color: #bcbec4;}
+.s3 { color: #2aacb8;}
+.s4 { color: #7a7e85;}
+.ls0 { height: 1px; border-width: 0; color: #43454a; background-color:#43454a}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Day2.ipynb</font>
+</center></td></tr></table>
+<pre><span class="s0">#%% 
+</span><span class="s1">from </span><span class="s0">importlib</span><span class="s2">.</span><span class="s0">metadata </span><span class="s1">import </span><span class="s0">Distribution</span>
+
+<span class="s1">import </span><span class="s0">numpy </span><span class="s1">as </span><span class="s0">np</span><hr class="ls0"><span class="s0">#%% 
+a </span><span class="s2">= </span><span class="s0">np</span><span class="s2">.</span><span class="s0">array</span><span class="s2">([</span><span class="s3">100000</span><span class="s2">,</span><span class="s3">200000</span><span class="s2">,</span><span class="s3">300000</span><span class="s2">,</span><span class="s3">400000</span><span class="s2">,</span><span class="s3">500000</span><span class="s2">,</span><span class="s3">600000</span><span class="s2">])</span>
+<span class="s0">b </span><span class="s2">= </span><span class="s0">np</span><span class="s2">.</span><span class="s0">array</span><span class="s2">([</span><span class="s3">0.10</span><span class="s2">,</span><span class="s3">0.20</span><span class="s2">,</span><span class="s3">0.25</span><span class="s2">,</span><span class="s3">0.30</span><span class="s2">,</span><span class="s3">0.10</span><span class="s2">,</span><span class="s3">0.05</span><span class="s2">])</span>
+<span class="s0">np</span><span class="s2">.</span><span class="s0">sum</span><span class="s2">(</span><span class="s0">a </span><span class="s2">* </span><span class="s0">b</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+np</span><span class="s2">.</span><span class="s0">dot</span><span class="s2">(</span><span class="s0">a</span><span class="s2">,</span><span class="s0">b</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+python functions for Binomial Distribution 
+ <hr class="ls0">#%% 
+</span><span class="s1">from </span><span class="s0">scipy</span><span class="s2">.</span><span class="s0">stats </span><span class="s1">import </span><span class="s0">binom</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">pmf</span><span class="s2">(</span><span class="s3">5</span><span class="s2">,</span><span class="s3">40</span><span class="s2">,</span><span class="s3">0.25</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">pmf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">5</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">40</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.25</span><span class="s2">)   </span><span class="s4">#Probability Mass Function</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">10</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">40</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.25</span><span class="s2">)  </span><span class="s4">#cumulative distribution function</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">19</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">40</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.25</span><span class="s2">)    </span><span class="s4">#survival function.</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">stats</span><span class="s2">(</span><span class="s0">n</span><span class="s2">=</span><span class="s3">40</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.25</span><span class="s2">)   </span><span class="s4">#mean,variance,standard deviation.</span><hr class="ls0"><span class="s0">#%% md 
+Que2 <hr class="ls0">#%% 
+binom</span><span class="s2">.</span><span class="s0">pmf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">5</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">20</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.15</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">12</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">20</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.15</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">10</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">20</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.15</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+Que3 <hr class="ls0">#%% 
+binom</span><span class="s2">.</span><span class="s0">pmf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">0</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">20</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.35</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">pmf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">10</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">20</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.35</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">13</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">20</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.35</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+binom</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">10</span><span class="s2">,</span><span class="s0">n</span><span class="s2">=</span><span class="s3">20</span><span class="s2">,</span><span class="s0">p</span><span class="s2">=</span><span class="s3">0.35</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+Poisson Distribution <hr class="ls0">#%% 
+</span><span class="s1">from </span><span class="s0">scipy</span><span class="s2">.</span><span class="s0">stats </span><span class="s1">import </span><span class="s0">poisson</span><hr class="ls0"><span class="s0">#%% 
+poisson</span><span class="s2">.</span><span class="s0">pmf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">5</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">12</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+poisson</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">12</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">12</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+poisson</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">14</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">12</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+poisson</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">12</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">12</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+r</span><span class="s2">=</span><span class="s0">np</span><span class="s2">.</span><span class="s0">array</span><span class="s2">([</span><span class="s3">10</span><span class="s2">,</span><span class="s3">11</span><span class="s2">,</span><span class="s3">12</span><span class="s2">,</span><span class="s3">13</span><span class="s2">,</span><span class="s3">14</span><span class="s2">,</span><span class="s3">15</span><span class="s2">])</span>
+<span class="s0">poisson</span><span class="s2">.</span><span class="s0">pmf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s0">r</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">12</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+poisson</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">15</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">12</span><span class="s2">)-</span><span class="s0">poisson</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">9</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">12</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+Que4 <hr class="ls0">#%% 
+poisson</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">70</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">56</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+poisson</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">19</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">56</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% md 
+Que5 <hr class="ls0">#%% 
+poisson</span><span class="s2">.</span><span class="s0">sf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">5</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">4</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+poisson</span><span class="s2">.</span><span class="s0">cdf</span><span class="s2">(</span><span class="s0">k</span><span class="s2">=</span><span class="s3">2</span><span class="s2">,</span><span class="s0">mu</span><span class="s2">=</span><span class="s3">4</span><span class="s2">)</span></pre>
+</body>
+</html>

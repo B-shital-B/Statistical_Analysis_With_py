@@ -1,0 +1,55 @@
+<html>
+<head>
+<title>sample.ipynb</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+.s1 { color: #cf8e6d;}
+.s2 { color: #bcbec4;}
+.s3 { color: #6aab73;}
+.s4 { color: #7a7e85;}
+.s5 { color: #2aacb8;}
+.ls0 { height: 1px; border-width: 0; color: #43454a; background-color:#43454a}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+sample.ipynb</font>
+</center></td></tr></table>
+<pre><span class="s0">#%% 
+</span><span class="s1">import </span><span class="s0">numpy </span><span class="s1">as </span><span class="s0">np</span>
+<span class="s1">import </span><span class="s0">pandas </span><span class="s1">as </span><span class="s0">pd</span>
+<span class="s1">from </span><span class="s0">pandas</span><span class="s2">.</span><span class="s0">core</span><span class="s2">.</span><span class="s0">interchange </span><span class="s1">import </span><span class="s0">dataframe</span><hr class="ls0"><span class="s0">#%% 
+cars </span><span class="s2">= </span><span class="s0">pd</span><span class="s2">.</span><span class="s0">read_csv</span><span class="s2">(</span><span class="s3">&quot;D:/Datasets/Datasets/cars2018.csv&quot;</span><span class="s2">)</span>
+<span class="s0">cars</span><hr class="ls0"><span class="s0">#%% 
+cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">mean</span><span class="s2">()   </span><span class="s4">#Miles Per Galen</span><hr class="ls0"><span class="s0">#%% 
+cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">median</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s5">0.25</span><span class="s2">,</span><span class="s5">0.50</span><span class="s2">,</span><span class="s5">0.75</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">describe</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+</span><span class="s2">(</span><span class="s0">cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s5">0.75</span><span class="s2">]).</span><span class="s0">values </span><span class="s2">- </span><span class="s0">cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s5">0.25</span><span class="s2">]).</span><span class="s0">values</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+</span><span class="s2">(</span><span class="s0">cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s5">0.75</span><span class="s2">]).</span><span class="s0">values </span><span class="s2">- </span><span class="s0">cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s5">0.25</span><span class="s2">]).</span><span class="s0">values</span><span class="s2">)/</span><span class="s5">2</span><hr class="ls0"><span class="s0">#%% 
+cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">max</span><span class="s2">() - </span><span class="s0">cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">min</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+type</span><span class="s2">(</span><span class="s0">cars</span><span class="s2">)</span><hr class="ls0"><span class="s0">#%% 
+cars</span><hr class="ls0"><span class="s0">#%% 
+type</span><span class="s2">(</span><span class="s0">cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+a</span><span class="s2">=</span><span class="s0">np</span><span class="s2">.</span><span class="s0">array</span><span class="s2">([</span><span class="s5">45</span><span class="s2">,</span><span class="s5">23</span><span class="s2">,</span><span class="s5">56</span><span class="s2">,</span><span class="s5">56</span><span class="s2">,</span><span class="s5">99</span><span class="s2">])</span>
+<span class="s0">a</span><hr class="ls0"><span class="s0">#%% 
+b</span><span class="s2">=</span><span class="s0">np</span><span class="s2">.</span><span class="s0">array</span><span class="s2">([[</span><span class="s5">23</span><span class="s2">,</span><span class="s5">45</span><span class="s2">,</span><span class="s5">67</span><span class="s2">],[</span><span class="s5">76</span><span class="s2">,</span><span class="s5">22</span><span class="s2">,</span><span class="s5">34</span><span class="s2">]])</span>
+<span class="s0">b</span><hr class="ls0"><span class="s0">#%% 
+b</span><span class="s2">.</span><span class="s0">shape</span><hr class="ls0"><span class="s0">#%% md 
+Numpy object into dataframe <hr class="ls0">#%% 
+cars</span><span class="s2">.</span><span class="s0">info</span><span class="s2">() </span><span class="s4">#meta Data</span>
+<hr class="ls0"><span class="s0">#%% 
+cars</span><span class="s2">.</span><span class="s0">dtypes</span><hr class="ls0"><span class="s0">#%% 
+cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">var</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">std</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% md 
+# coefficient of variation <hr class="ls0">#%% 
+cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">std</span><span class="s2">()/</span><span class="s0">cars</span><span class="s2">[</span><span class="s3">'MPG'</span><span class="s2">].</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+</span><span class="s1">def </span><span class="s0">CV</span><span class="s2">(</span><span class="s0">input</span><span class="s2">):</span>
+    <span class="s0">ans</span><span class="s2">=</span><span class="s0">np</span><span class="s2">.</span><span class="s0">std</span><span class="s2">(</span><span class="s0">input</span><span class="s2">)/</span><span class="s0">np</span><span class="s2">.</span><span class="s0">mean</span><span class="s2">(</span><span class="s0">input</span><span class="s2">)</span>
+    <span class="s1">return </span><span class="s0">ans</span><hr class="ls0"><span class="s0">#%% 
+CV</span><span class="s2">(</span><span class="s0">cars</span><span class="s2">[</span><span class="s3">&quot;MPG&quot;</span><span class="s2">])</span></pre>
+</body>
+</html>

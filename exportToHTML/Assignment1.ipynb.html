@@ -1,0 +1,70 @@
+<html>
+<head>
+<title>Assignment1.ipynb</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #bcbec4;}
+.s1 { color: #cf8e6d;}
+.s2 { color: #bcbec4;}
+.s3 { color: #6aab73;}
+.s4 { color: #2aacb8;}
+.ls0 { height: 1px; border-width: 0; color: #43454a; background-color:#43454a}
+</style>
+</head>
+<body bgcolor="#1e1f22">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Assignment1.ipynb</font>
+</center></td></tr></table>
+<pre><span class="s0">#%% md 
+Assignment No 1 
+ 
+Consider the dataset Housing.csv. 
+ 
+Calculate the following for variables lotsize and price: 
+ 
+Mean, std deviation, median and quartiles. 
+ 
+Mean, std deviation, median and quartiles grouped by variable airco. 
+ 
+Mean, std deviation, median and quartiles grouped by variable prefeara. 
+ <hr class="ls0">#%% 
+</span><span class="s1">import </span><span class="s0">numpy </span><span class="s1">as </span><span class="s0">np</span>
+<span class="s1">import </span><span class="s0">pandas </span><span class="s1">as </span><span class="s0">pd</span>
+<span class="s1">from </span><span class="s0">scipy </span><span class="s1">import </span><span class="s0">stats</span>
+<span class="s1">import </span><span class="s0">os</span><hr class="ls0"><span class="s0">#%% 
+housing </span><span class="s2">= </span><span class="s0">pd</span><span class="s2">.</span><span class="s0">read_csv</span><span class="s2">(</span><span class="s3">&quot;D:/Datasets/Datasets/Housing.csv&quot;</span><span class="s2">)</span>
+<span class="s0">housing</span><hr class="ls0"><span class="s0">#%% md 
+Mean, std deviation, median and quartiles lotsize <hr class="ls0">#%% 
+housing</span><span class="s2">[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">median</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s4">0.25</span><span class="s2">,</span><span class="s4">0.50</span><span class="s2">,</span><span class="s4">0.75</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">std</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% md 
+Mean, std deviation, median and quartiles price <hr class="ls0">#%% 
+housing</span><span class="s2">[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">median</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s4">0.25</span><span class="s2">,</span><span class="s4">0.50</span><span class="s2">,</span><span class="s4">0.75</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">std</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% md 
+Mean, std deviation, median and quartiles grouped by variable airco <hr class="ls0">#%% 
+</span>
+<span class="s0">housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'airco'</span><span class="s2">)[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'airco'</span><span class="s2">)[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">median</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'airco'</span><span class="s2">)[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">std</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'airco'</span><span class="s2">)[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s4">0.25</span><span class="s2">,</span><span class="s4">0.50</span><span class="s2">,</span><span class="s4">0.75</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'airco'</span><span class="s2">)[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">std</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'airco'</span><span class="s2">)[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'airco'</span><span class="s2">)[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">median</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'airco'</span><span class="s2">)[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s4">0.25</span><span class="s2">,</span><span class="s4">0.50</span><span class="s2">,</span><span class="s4">0.75</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% md 
+Mean, std deviation, median and quartiles grouped by variable prefarea <hr class="ls0">#%% 
+</span>
+<span class="s0">housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'prefarea'</span><span class="s2">)[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'prefarea'</span><span class="s2">)[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">std</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'prefarea'</span><span class="s2">)[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">median</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'prefarea'</span><span class="s2">)[</span><span class="s3">'price'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s4">0.25</span><span class="s2">,</span><span class="s4">0.50</span><span class="s2">,</span><span class="s4">0.75</span><span class="s2">])</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'prefarea'</span><span class="s2">)[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">mean</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'prefarea'</span><span class="s2">)[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">std</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'prefarea'</span><span class="s2">)[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">median</span><span class="s2">()</span><hr class="ls0"><span class="s0">#%% 
+housing</span><span class="s2">.</span><span class="s0">groupby</span><span class="s2">(</span><span class="s3">'prefarea'</span><span class="s2">)[</span><span class="s3">'lotsize'</span><span class="s2">].</span><span class="s0">quantile</span><span class="s2">([</span><span class="s4">0.25</span><span class="s2">,</span><span class="s4">0.50</span><span class="s2">,</span><span class="s4">0.75</span><span class="s2">])</span></pre>
+</body>
+</html>
